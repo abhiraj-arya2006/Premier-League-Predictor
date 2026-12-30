@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+.pytest_cache/
+
+# This computer only
+.kombai/
+.streamlit/secrets.toml
+record-here.txt
+data/predictions.backup.csv
+data/*.tmp

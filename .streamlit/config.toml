@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#B5491B"
+backgroundColor = "#FFF1E6"
+secondaryBackgroundColor = "#FAEADC"
+textColor = "#231E1A"
+borderColor = "#E3D3C6"
+baseRadius = "8px"
+font = "'Asap':https://fonts.googleapis.com/css2?family=Asap:wght@400;500;600;700&display=swap"
+headingFont = "'Rokkitt':https://fonts.googleapis.com/css2?family=Rokkitt:wght@400;500;600;700&display=swap"
+
+[client]
+toolbarMode = "viewer"
